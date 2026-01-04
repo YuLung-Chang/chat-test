@@ -1,0 +1,5 @@
+# 設定 go module
+go mod init server.go
+go mod tidy
+
+# 需安裝 pip install websocket-client
